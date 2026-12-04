@@ -74,8 +74,21 @@ export default function CourseworkPage() {
         <section className="coursework-section" aria-labelledby="clubs-heading">
           <h2 id="clubs-heading">Clubs &amp; societies</h2>
           <ul className="coursework-activities">
-            {activities.map((activity) => (
-              <li key={activity}>{activity}</li>
+            {activities.map(({ name, href }) => (
+              <li key={name}>
+                {href ? (
+                  <a
+                    className="text-link"
+                    href={href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    {name}
+                  </a>
+                ) : (
+                  name
+                )}
+              </li>
             ))}
           </ul>
         </section>

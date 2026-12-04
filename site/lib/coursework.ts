@@ -4,14 +4,17 @@ export type Course = {
   links: { label: string; href: string }[];
 };
 
-export const activities = [
-  'William F. Sharpe Fellow',
-  'AISF (AI Scholars Fellowship)',
-  'Bruin AI',
-  'Bruin Quant Traders',
-  'Bruin Poker',
-  'Bruin Software Engineers',
-  'Intramural Tennis',
+export const activities: { name: string; href?: string }[] = [
+  {
+    name: 'William F. Sharpe Fellow',
+    href: 'https://alumni.ucla.edu/content/sharpe-fellows-program/',
+  },
+  { name: 'AISF (AI Scholars Fellowship)' },
+  { name: 'Bruin AI', href: 'https://bruinai.org/' },
+  { name: 'Bruin Quant Traders', href: 'https://bruinquant.com/' },
+  { name: 'Bruin Poker' },
+  { name: 'Bruin Software Engineers', href: 'https://bseatucla.com/' },
+  { name: 'Intramural Tennis' },
 ];
 
 export const ibSubjects = [

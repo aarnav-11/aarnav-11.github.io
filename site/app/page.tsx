@@ -5,27 +5,27 @@ import LongBio from './long-bio';
 
 const experience = [
   {
-    title: 'Retriever Labs — Safety Researcher',
+    title: 'Retriever Labs- Researcher',
     date: 'Sep 2026–Present',
   },
   {
-    title: 'UCLA DTS — AI Software Engineer',
+    title: 'BigML Lab @ UCLA- Undergraduate Researcher',
     date: 'Aug 2026–Present',
   },
   {
-    title: 'BigML Lab @ UCLA — Undergraduate Researcher',
+    title: 'UCLA DTS- AI Software Engineer',
     date: 'Aug 2026–Present',
   },
   {
-    title: 'EXL (EXLData.ai) — Data Management Intern',
+    title: 'EXL (EXLData.ai)- Data Management Intern',
     date: 'Summer 2026',
   },
   {
-    title: '(Contract) Amazon Web Services — AI Software Engineering Intern',
+    title: '(Contract) Amazon Web Services- AI Software Engineering Intern',
     date: 'Spring 2026',
   },
   {
-    title: 'Diro — Software Engineering Intern (AI)',
+    title: 'Diro- Software Engineering Intern (AI)',
     date: 'Summer 2025',
   },
 ];
@@ -34,20 +34,20 @@ const research = [
   {
     title:
       'Beyond Prompt Selection: Learning to Allocate Rollouts for Efficient GRPO Training',
-    date: 'Under review · ICLR 2027',
+    date: 'Under review @ ICLR 2027',
     href: 'https://openreview.net/forum?id=5okwaPNsME',
   },
   {
     title:
       'Predicting the Next State Is Not Enough: JEPA Representations for Lean Theorem Proving',
-    date: 'MathNLP Workshop: EMNLP 2026',
-    href: '/documents/jepa-lean-theorem-proving.pdf',
+    date: 'MathNLP Workshop @ EMNLP 2026',
+    href: 'https://arxiv.org/abs/2609.32908',
   },
   {
     title:
       'Asymmetric Collapse in Model Merging: When Refusal Overwrites Recognition',
     date:
-      'AIW Workshop: COLM 2026 · Adv-ML × CoTMA Frontiers Workshop: COLM 2026',
+      'AIW Workshop: COLM 2026 and Adv-ML × CoTMA Frontiers Workshop @ COLM 2026',
     href: 'https://arxiv.org/abs/2607.27240',
   },
 ];
@@ -141,8 +141,9 @@ export default function Home() {
                 ) : (
                   <>
                     <p>
-                      I’m a student and engineer at UCLA, where I study computer
-                      science and mathematics and conduct research at the{' '}
+                      I am a Junior at UCLA, where I study computer
+                      science and mathematics and conduct research on 
+                      efficient machine learning at the{' '}
                       <a
                         className="text-link"
                         href="https://baharanm.github.io/bigml/"
@@ -159,6 +160,15 @@ export default function Home() {
             </section>
 
             <div className="writing-index">
+              <section aria-labelledby="interests-heading">
+                <h2 id="interests-heading">Currently interested in</h2>
+                <ul className="notes-list">
+                  <li>RL and post-training</li>
+                  <li>Inference optimizations</li>
+                  <li>Distributed Training</li>
+                  <li>Pre-training</li>
+                </ul>
+              </section>
               <section aria-labelledby="notes-heading">
                 <h2 id="notes-heading">Experience</h2>
                 <div className="blogs-list">
